@@ -88,8 +88,3 @@ No build process or dependencies are required.
 This demo was built to clearly communicate system architecture, migration approach, and scalability strategy for a multi-tenant SaaS platform.
 
 It focuses on technical transparency and operational planning rather than marketing presentation.
-
-## Author
-
-Kashif Ilyas  
-Senior Full Stack Engineer
